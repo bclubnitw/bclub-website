@@ -52,7 +52,7 @@ export default function NameplateCard({ item, committeeId, isFlipped, onToggle }
         <div className="flex items-center gap-2">
           <span>BCLUB NITW</span>
           <span className="opacity-50">•</span>
-          <span>BMUN 2026</span>
+          <span>BMUN 2027</span>
         </div>
         <span>{committeeId}</span>
       </div>

@@ -39,11 +39,11 @@ export default function ClassifiedDossier() {
           {/* Draft Posters Integration (Left & Right) */}
           <div className="pointer-events-none absolute inset-0 overflow-hidden select-none">
             <div className="absolute -left-16 top-10 w-80 h-125 border-4 border-black rotate-[-8deg] opacity-60 shadow-[20px_20px_0px_rgba(0,0,0,0.5)] hidden md:block">
-              <Image src="/bmun_poster1.jpeg" alt="BMUN Draft" fill className="object-cover grayscale mix-blend-luminosity" />
+              <Image src="/events/bmun_poster1.jpeg" alt="BMUN Draft" fill className="object-cover grayscale mix-blend-luminosity" />
               <div className="absolute inset-0 bg-red-600 mix-blend-multiply opacity-80" />
             </div>
             <div className="absolute -right-16 bottom-0 w-80 h-125 border-4 border-black rotate-6 opacity-60 shadow-[20px_20px_0px_rgba(0,0,0,0.5)] hidden md:block">
-              <Image src="/bmun_poster2.jpeg" alt="BMUN Draft" fill className="object-cover grayscale mix-blend-luminosity" />
+              <Image src="/events/bmun_poster3.jpeg" alt="BMUN Draft" fill className="object-cover grayscale mix-blend-luminosity" />
               <div className="absolute inset-0 bg-red-600 mix-blend-multiply opacity-80" />
             </div>
           </div>
@@ -57,7 +57,7 @@ export default function ClassifiedDossier() {
                 CONFIDENTIAL DOSSIER
               </span>
               <span className="font-display text-xl font-black text-white tracking-widest uppercase drop-shadow-[2px_2px_0px_#000]">
-                BMUN 2026
+                BMUN 2027
               </span>
             </div>
 

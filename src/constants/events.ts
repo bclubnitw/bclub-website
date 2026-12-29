@@ -21,26 +21,24 @@ export const CLUB_EVENTS: ClubEvent[] = [
   // UPCOMING EVENTS (Academic Year 2026-27)
   // ==========================================
   {
-    id: "bmun-2026",
-    title: "BMUN 2026",
+    id: "bmun-2027",
+    title: "BMUN 2027",
     tagline: "Crisis Simulation & Geopolitical Strategy Summit",
-    date: "2027-01-02",
+    date: "2027-01-10",
     endDate: null,
-    time: null,
+    time: "9:30 AM",
     academicYear: "2026-27",
-    venue: "TBA",
+    venue: "MBA Seminar Hall",
     description:
-      `🌍 𝐁𝐌𝐔𝐍 '𝟐𝟔 ┋ 𝐂𝐫𝐚𝐬𝐡 𝐭𝐡𝐞 𝐜𝐨𝐫𝐫𝐮𝐩𝐭𝐢𝐨𝐧.
+      `🌐 A Model-United Nations like no other.
 
-        🌐 A Model-United Nations like no other.
+𝐓𝐇𝐄 𝐁𝐔𝐒𝐈𝐍𝐄𝐒𝐒 𝐂𝐋𝐔𝐁 𝐏𝐑𝐄𝐒𝐄𝐍𝐓𝐒, 𝐁𝐌𝐔𝐍 𝟐𝟎𝟐𝟔, awaiting your delegacy! Heated debates, The craziest alliances, Diplomatic fights (sharp words with a smile) and much more...
 
-        𝐓𝐇𝐄 𝐁𝐔𝐒𝐈𝐍𝐄𝐒𝐒 𝐂𝐋𝐔𝐁 𝐏𝐑𝐄𝐒𝐄𝐍𝐓𝐒, 𝐁𝐌𝐔𝐍 𝟐𝟎𝟐𝟔, awaiting your delegacy! Heated debates, The craziest alliances, Diplomatic fights (sharp words with a smile) and much more...
+𝐏𝐀𝐑𝐓𝐈𝐂𝐈𝐏𝐀𝐓𝐄 𝐈𝐍 𝐓𝐄𝐀𝐌𝐒 𝐎𝐅 𝟐! Make sure you have your partner in crime (whoever it might be 👀) because this level of drama 𝐂𝐀𝐍𝐍𝐎𝐓 be handled by one.
 
-        𝐏𝐀𝐑𝐓𝐈𝐂𝐈𝐏𝐀𝐓𝐄 𝐈𝐍 𝐓𝐄𝐀𝐌𝐒 𝐎𝐅 𝟐! Make sure you have your partner in crime (whoever it might be 👀) because this level of drama 𝐂𝐀𝐍𝐍𝐎𝐓 be handled by one.
-
-        Debate. Fight. Be the world leader you want them to be.
-        Committees? 𝐓𝐨𝐩-𝐬𝐞𝐜𝐫𝐞𝐭 𝐍𝐈𝐓𝐖 𝐜𝐥𝐚𝐬𝐬𝐢𝐟𝐢𝐞𝐝 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧... but BCLUB has gotten some leaked-intel, shhh!`,
-    poster: "bmun_poster2.jpeg",
+Debate. Fight. Be the world leader you want them to be.
+Committees? 𝐓𝐨𝐩-𝐬𝐞𝐜𝐫𝐞𝐭 𝐍𝐈𝐓𝐖 𝐜𝐥𝐚𝐬𝐬𝐢𝐟𝐢𝐞𝐝 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧... but BCLUB has gotten some leaked-intel, shhh!`,
+    poster: "bmun_poster3.jpeg",
     registrationLink: null,
     registrationDeadline: null,
     whatsappLink: null,
